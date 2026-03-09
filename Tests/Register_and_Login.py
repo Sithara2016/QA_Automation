@@ -12,7 +12,7 @@ class TestSearch(baseTest):
         Register.Navigate_to_Register_page(logger)
         Register.Fill_Register_Details(logger)
         assert Register.registration_Confirmation(logger),"Could not complete registration"
-
+    # Testing login 
     def test_login(self,logger):
         Login = Register_login(self.driver)
         Login.login_to_Account( Variables.valid_email,Variables.valid_password,logger)
